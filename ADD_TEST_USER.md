@@ -18,9 +18,7 @@ Your OAuth app is in "Testing" mode, so you need to add your email as a test use
    - Click the **"+ ADD USERS"** button
 
 3. **Add Your Email:**
-   - Enter the email address you want to use:
-     - `tanexportposigen@gmail.com` (the one shown in the error)
-     - OR `tantrasferposigen@gmail.com` (the one we've been using)
+   - Enter the email address you want to use (e.g., `your-email@gmail.com`)
    - **Important:** Use the **exact email** you'll authenticate with
    - Click **"ADD"**
 
@@ -35,14 +33,11 @@ Your OAuth app is in "Testing" mode, so you need to add your email as a test use
 ## Which Email Should I Use?
 
 **Use the email that matches your MBOX file:**
-- If your MBOX file is for `tan@posigen.com`, use that
+- If your MBOX file is for a specific domain, use that email
 - If you have a Gmail account, use that Gmail address
-- **The email in the error (`tanexportposigen@gmail.com`) is the one trying to authenticate**
+- **The email shown in the error message is the one trying to authenticate**
 
-**Recommendation:** Add **both emails** as test users if you're not sure:
-- `tanexportposigen@gmail.com`
-- `tantrasferposigen@gmail.com`
-- `tan@posigen.com` (if that's the account you're using)
+**Recommendation:** Add all relevant emails as test users if you're not sure which one to use
 
 ## After Adding Test User
 
@@ -52,8 +47,8 @@ Once you've added the test user:
 2. **Close any open OAuth error pages**
 3. **Run the command again:**
    ```bash
-   mbox-uploader "/Users/ingvi/Downloads/tan@ export/tan@posigen.com gmail/tan@posigen_export_gmail--tan@posigen.com-tmqj7u.mbox" \
-       --email tanexportposigen@gmail.com \
+   mbox-uploader /path/to/your/archive.mbox \
+       --email your-email@gmail.com \
        --oauth \
        --dry-run
    ```
@@ -70,6 +65,6 @@ If you still get "access_denied" after adding the test user:
    - Sometimes Google takes a few minutes to update
 
 3. **Check you're in the right project:**
-   - Make sure you're editing the OAuth consent screen for the **"tan-transfer"** project
+   - Make sure you're editing the OAuth consent screen for the correct Google Cloud project
    - The project name should match your `client_secret.json` file
 
